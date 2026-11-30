@@ -1,0 +1,8 @@
+type: custom:aquarium-heaters-card
+title: Aquarium Heaters
+tanks:
+  - name: Tank 1
+    temperature: sensor.aquarium_tank_1_temperature
+    target: select.aquarium_tank_1_target
+    status: sensor.aquarium_tank_1_status
+    automatic_heat: switch.aquarium_tank_1_automatic_heat
